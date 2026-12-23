@@ -56,6 +56,16 @@ figcaption{margin-top:8px;font-size:15px}
 .play span::before{content:"";position:absolute;left:20px;top:50%;translate:0 -50%;border:8px solid transparent;border-left:13px solid var(--ink);border-right:0}
 .play:hover span{background:#ffc75f}
 
+.crew{background:var(--night)}
+.crew .lead a,.crew .small a{color:var(--gold)}
+.tapes{columns:3;column-gap:clamp(24px,3.4vw,56px);margin:34px 0 30px}
+.tapes div{break-inside:avoid;margin-bottom:30px}
+.tapes h3{color:var(--teal);padding-bottom:10px;border-bottom:2px solid var(--dusk)}
+.tapes a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;padding:11px 0;text-decoration:none;border-bottom:1px solid var(--dusk);overflow-wrap:anywhere}
+.tapes a:hover b{text-decoration:underline;text-underline-offset:4px}
+.tapes span{grid-row:2;font-size:15px;opacity:.82}
+.tapes i{font-style:normal;font-size:15px;opacity:.82;white-space:nowrap}
+
 .fans,.ask{background:var(--paper);color:var(--ink)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);margin-top:36px}
 .two h3{padding-bottom:12px;border-bottom:3px solid var(--ink)}
@@ -74,12 +84,12 @@ ul{list-style:none;margin:0;padding:0}
 footer{padding-block:28px 40px;font-size:15px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}
 footer a{display:inline-block;padding:10px 0;margin-right:18px}
 
-@media(max-width:1000px){.hours{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1000px){.tapes{columns:2}.hours{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
   .hero{grid-template-columns:minmax(0,1fr)}.hero .shot{order:-1;height:auto;min-height:0;aspect-ratio:4/3}
   .say{padding:26px 18px 40px}
   .watch,.two,.qs{grid-template-columns:minmax(0,1fr)}
   .wide{aspect-ratio:4/3}
 }
-@media(max-width:560px){.hours,.cols,.pair{grid-template-columns:minmax(0,1fr)}.logo img{width:160px}nav{gap:0 18px;font-size:16px}.btn{flex:1 1 auto;justify-content:center}}
+@media(max-width:560px){.tapes{columns:1}.hours,.cols,.pair{grid-template-columns:minmax(0,1fr)}.logo img{width:160px}nav{gap:0 18px;font-size:16px}.btn{flex:1 1 auto;justify-content:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
